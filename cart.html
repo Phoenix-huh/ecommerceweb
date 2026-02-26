@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — Spice Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Spice <span>Garden</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="cart.html" class="cart-link">
+        Cart
+        <span id="cart-count" class="hidden">0</span>
+      </a></li>
+    </ul>
+  </nav>
+
+  <div class="cart-section">
+    <h1>Your Cart</h1>
+    <p class="sub">Review your items before placing an order</p>
+
+    <!-- Empty state -->
+    <div id="cart-empty" class="cart-empty" style="display:none;">
+      <div class="icon">🛒</div>
+      <h3>Nothing here yet</h3>
+      <p>Looks like you haven't added anything to your cart. Head over to our menu to get started.</p>
+      <a href="menu.html" class="btn btn-primary">Browse Menu</a>
+    </div>
+
+    <!-- Cart items -->
+    <div id="cart-items-container"></div>
+
+    <!-- Summary -->
+    <div id="cart-summary" class="cart-summary" style="display:none;">
+      <h3>Order Summary</h3>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="summary-subtotal">₹0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Delivery</span>
+        <span id="summary-delivery">₹40.00</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total</span>
+        <span id="summary-total">₹0.00</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary">Proceed to Checkout →</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Spice Garden</h3>
+        <p>Authentic Indian cuisine made with care, served with warmth. Open every day from noon until 10:30 PM.</p>
+        <div class="social-links" style="margin-top: 18px;">
+          <a href="#" title="Instagram">In</a>
+          <a href="#" title="Facebook">Fb</a>
+          <a href="#" title="Twitter">Tw</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📍 14, MG Road, Koramangala<br>Bengaluru — 560095</p>
+        <p style="margin-top:10px;">📞 +91 98765 43210</p>
+        <p>✉ hello@spicegarden.in</p>
+        <p style="margin-top:10px;">Hours: 12 PM – 10:30 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 Spice Garden. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

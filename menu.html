@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Spice Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Spice <span>Garden</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="cart.html" class="cart-link">
+        Cart
+        <span id="cart-count" class="hidden">0</span>
+      </a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <div class="page-banner">
+    <h1>Our Menu</h1>
+    <p>Handcrafted dishes from across India's culinary landscape</p>
+  </div>
+
+  <!-- Menu -->
+  <div class="menu-section">
+
+    <!-- Filters -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Main Course</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="beverages">Beverages</button>
+    </div>
+
+    <!-- Starters -->
+    <div class="category-section" data-category="starters">
+      <h2 class="category-heading">Starters <span>&amp; Snacks</span></h2>
+      <div class="menu-grid">
+
+        <div class="menu-card"
+          data-id="paneer-tikka"
+          data-name="Paneer Tikka"
+          data-price="260"
+          data-image="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80" alt="Paneer Tikka">
+          <div class="menu-card-body">
+            <h3>Paneer Tikka</h3>
+            <p class="desc">Tandoor-grilled cottage cheese with bell peppers, onion, and chaat masala.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹260</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="samosa"
+          data-name="Samosa (2 pcs)"
+          data-price="80"
+          data-image="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="Samosa">
+          <div class="menu-card-body">
+            <h3>Samosa (2 pcs)</h3>
+            <p class="desc">Crisp pastry filled with spiced potatoes and peas. Served with mint chutney.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹80</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="chicken-65"
+          data-name="Chicken 65"
+          data-price="280"
+          data-image="https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=600&q=80" alt="Chicken 65">
+          <div class="menu-card-body">
+            <h3>Chicken 65</h3>
+            <p class="desc">Deep-fried chicken bites in a fiery red marinade with curry leaves and chillies.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹280</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="onion-bhaji"
+          data-name="Onion Bhaji"
+          data-price="120"
+          data-image="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Onion Bhaji">
+          <div class="menu-card-body">
+            <h3>Onion Bhaji</h3>
+            <p class="desc">Golden crispy fritters made with sliced onions, gram flour, and fresh coriander.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹120</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Main Course -->
+    <div class="category-section" data-category="mains">
+      <h2 class="category-heading">Main <span>Course</span></h2>
+      <div class="menu-grid">
+
+        <div class="menu-card"
+          data-id="butter-chicken"
+          data-name="Butter Chicken"
+          data-price="320"
+          data-image="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&q=80" alt="Butter Chicken">
+          <div class="menu-card-body">
+            <h3>Butter Chicken</h3>
+            <p class="desc">Grilled chicken in a creamy tomato sauce with kasuri methi and whole spices.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹320</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="dal-makhani"
+          data-name="Dal Makhani"
+          data-price="220"
+          data-image="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80" alt="Dal Makhani">
+          <div class="menu-card-body">
+            <h3>Dal Makhani</h3>
+            <p class="desc">Black lentils slow-cooked overnight with butter, cream, and aromatic spices.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹220</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="lamb-rogan-josh"
+          data-name="Lamb Rogan Josh"
+          data-price="380"
+          data-image="https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=600&q=80" alt="Lamb Rogan Josh">
+          <div class="menu-card-body">
+            <h3>Lamb Rogan Josh</h3>
+            <p class="desc">Slow-braised lamb in a rich Kashmiri sauce with whole spices and dried chillies.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹380</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="palak-paneer"
+          data-name="Palak Paneer"
+          data-price="240"
+          data-image="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?w=600&q=80" alt="Palak Paneer">
+          <div class="menu-card-body">
+            <h3>Palak Paneer</h3>
+            <p class="desc">Fresh spinach purée with soft cubes of cottage cheese, tempered with garlic and ginger.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹240</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="chicken-biryani"
+          data-name="Chicken Biryani"
+          data-price="340"
+          data-image="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80" alt="Chicken Biryani">
+          <div class="menu-card-body">
+            <h3>Chicken Biryani</h3>
+            <p class="desc">Dum-cooked basmati rice with spiced chicken, saffron, and crispy onions. Serves one.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹340</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="garlic-naan"
+          data-name="Garlic Naan"
+          data-price="60"
+          data-image="https://images.unsplash.com/photo-1617692855027-33b14f061079?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1617692855027-33b14f061079?w=600&q=80" alt="Garlic Naan">
+          <div class="menu-card-body">
+            <h3>Garlic Naan</h3>
+            <p class="desc">Leavened flatbread from our tandoor, brushed with garlic butter and fresh coriander.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹60</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="category-section" data-category="desserts">
+      <h2 class="category-heading">Desserts <span>&amp; Sweets</span></h2>
+      <div class="menu-grid">
+
+        <div class="menu-card"
+          data-id="gulab-jamun"
+          data-name="Gulab Jamun"
+          data-price="110"
+          data-image="https://images.unsplash.com/photo-1601303516534-bf5686c7f89a?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1601303516534-bf5686c7f89a?w=600&q=80" alt="Gulab Jamun">
+          <div class="menu-card-body">
+            <h3>Gulab Jamun</h3>
+            <p class="desc">Soft milk-solid dumplings soaked in rosewater syrup. Served warm, two pieces.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹110</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="kheer"
+          data-name="Kheer"
+          data-price="130"
+          data-image="https://images.unsplash.com/photo-1611334624004-58524e98e92a?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1611334624004-58524e98e92a?w=600&q=80" alt="Kheer">
+          <div class="menu-card-body">
+            <h3>Kheer</h3>
+            <p class="desc">Slow-cooked rice pudding with cardamom, saffron strands, and chopped pistachios.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹130</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="mango-kulfi"
+          data-name="Mango Kulfi"
+          data-price="120"
+          data-image="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=600&q=80" alt="Mango Kulfi">
+          <div class="menu-card-body">
+            <h3>Mango Kulfi</h3>
+            <p class="desc">Traditional Indian ice cream made with condensed milk and Alphonso mango pulp.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹120</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Beverages -->
+    <div class="category-section" data-category="beverages">
+      <h2 class="category-heading">Beverages <span>&amp; Drinks</span></h2>
+      <div class="menu-grid">
+
+        <div class="menu-card"
+          data-id="mango-lassi"
+          data-name="Mango Lassi"
+          data-price="90"
+          data-image="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&q=80" alt="Mango Lassi">
+          <div class="menu-card-body">
+            <h3>Mango Lassi</h3>
+            <p class="desc">Thick yoghurt blended with sweet Alphonso mango and a pinch of cardamom.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹90</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="masala-chai"
+          data-name="Masala Chai"
+          data-price="50"
+          data-image="https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?w=600&q=80" alt="Masala Chai">
+          <div class="menu-card-body">
+            <h3>Masala Chai</h3>
+            <p class="desc">Strong black tea simmered with ginger, cardamom, cinnamon, and whole cloves.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹50</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card"
+          data-id="rose-sharbat"
+          data-name="Rose Sharbat"
+          data-price="70"
+          data-image="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80" alt="Rose Sharbat">
+          <div class="menu-card-body">
+            <h3>Rose Sharbat</h3>
+            <p class="desc">Chilled rose syrup with basil seeds, milk, and a squeeze of lime. Refreshing.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹70</span>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end menu-section -->
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Spice Garden</h3>
+        <p>Authentic Indian cuisine made with care, served with warmth. Open every day from noon until 10:30 PM.</p>
+        <div class="social-links" style="margin-top: 18px;">
+          <a href="#" title="Instagram">In</a>
+          <a href="#" title="Facebook">Fb</a>
+          <a href="#" title="Twitter">Tw</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📍 14, MG Road, Koramangala<br>Bengaluru — 560095</p>
+        <p style="margin-top:10px;">📞 +91 98765 43210</p>
+        <p>✉ hello@spicegarden.in</p>
+        <p style="margin-top:10px;">Hours: 12 PM – 10:30 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 Spice Garden. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

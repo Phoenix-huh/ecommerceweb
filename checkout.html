@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Spice Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Spice <span>Garden</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="cart.html" class="cart-link">
+        Cart
+        <span id="cart-count" class="hidden">0</span>
+      </a></li>
+    </ul>
+  </nav>
+
+  <div class="checkout-section">
+    <h1>Checkout</h1>
+    <p class="sub">Almost there — fill in your details and place your order</p>
+
+    <!-- Form wrapper — hidden after submit -->
+    <div id="form-wrapper">
+
+      <form id="checkout-form" class="checkout-form" novalidate>
+
+        <!-- Order summary -->
+        <div class="order-summary-box">
+          <h4>Your Order</h4>
+          <div class="order-summary-lines" id="order-summary-lines">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="form-divider">Delivery Details</div>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Priya Sharma" autocomplete="name">
+          <span class="error-msg">Please enter your full name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="98765 43210" autocomplete="tel">
+          <span class="error-msg">Enter a valid 10-digit phone number.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" name="address" placeholder="Flat 4B, Sunrise Apartments, 12th Cross, Indiranagar, Bengaluru — 560038" autocomplete="street-address"></textarea>
+          <span class="error-msg">Please enter your delivery address.</span>
+        </div>
+
+        <div class="form-divider">Payment Method</div>
+
+        <div class="form-group">
+          <div class="payment-options">
+            <div class="payment-option">
+              <input type="radio" id="cod" name="payment" value="cod" checked>
+              <label for="cod">💵 Cash on Delivery</label>
+            </div>
+            <div class="payment-option">
+              <input type="radio" id="upi" name="payment" value="upi">
+              <label for="upi">📱 UPI / QR Code</label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:16px; font-size:1rem; margin-top:8px;">
+          Place Order
+        </button>
+
+        <p style="font-size:0.82rem; color:var(--text-muted); text-align:center; margin-top:12px;">
+          By placing your order you agree to our delivery terms. Estimated arrival: 35–45 minutes.
+        </p>
+
+      </form>
+    </div>
+
+    <!-- Confirmation — shown after submit -->
+    <div id="order-confirmation" class="confirmation-box">
+      <div class="check-icon">✓</div>
+      <h2>Order Placed!</h2>
+      <p>Thank you for your order. Your food is being prepared and will be with you in 35–45 minutes.<br><br>
+      Order ID: <strong id="order-id"></strong></p>
+      <a href="menu.html" class="btn btn-primary">Order More Food</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Spice Garden</h3>
+        <p>Authentic Indian cuisine made with care, served with warmth. Open every day from noon until 10:30 PM.</p>
+        <div class="social-links" style="margin-top: 18px;">
+          <a href="#" title="Instagram">In</a>
+          <a href="#" title="Facebook">Fb</a>
+          <a href="#" title="Twitter">Tw</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📍 14, MG Road, Koramangala<br>Bengaluru — 560095</p>
+        <p style="margin-top:10px;">📞 +91 98765 43210</p>
+        <p>✉ hello@spicegarden.in</p>
+        <p style="margin-top:10px;">Hours: 12 PM – 10:30 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 Spice Garden. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
